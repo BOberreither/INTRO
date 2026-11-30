@@ -1470,7 +1470,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 		<rdfs:comment xml:lang="en">This class contains textual features, usually found on texts – but possibly also on images. It is very likely that instances of other INT4 Feature subclasses can be classified as textual features at the same time.
 		Examples:
 		– A poetic stanza or certain type thereof.
-		– A poetic verse or certain type thereof.
+		– A poetic line (verse) or certain type thereof.
 		– A book chapter.
 		– A dramatic scene.
 		– A rhyme or certain type thereof.
@@ -1593,6 +1593,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT24_TextualFeature"/>
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Part"/>
 		<rdfs:label xml:lang="en">INT Act (Drama)</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents acts as an INT Part of (usually) a drama text. (Its occurrences in specific texts are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1602,6 +1603,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Atmosphere">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Atmosphere</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents atmosphere as an INT9 Semantic Feature – described or referred to as a feature of, e. g., a narration, poem, drama, or image. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1611,6 +1613,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Character">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Character</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents characters as an INT9 Semantic Feature: fictional or fictionalized persons or other agents in a text or image. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1620,6 +1623,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Constellation">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Constellation</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents the occurrence of two or more other features together as an INT9 Semantic Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.) The Actualization can be linked to the Actualizations that together form the constellation via R3 constellates.</rdfs:comment>
 	</owl:Class>
 
 
@@ -1630,6 +1634,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_PragmaticFeature"/>
 		<rdfs:label xml:lang="en">INT Definition</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents definitions of entities of any kind as an INT9 Semantic Feature (and INT Pragmatic Feature). (Its occurrences in specific texts or images are INT2 Actualizations of Feature.) The Actualization can be linked to the defined entity (an INT11 Type of Interrelation, INT4 Feature or INT6 Architext) via R4 defines.</rdfs:comment>
 	</owl:Class>
 
 
@@ -1640,6 +1645,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_PragmaticFeature"/>
 		<rdfs:label xml:lang="en">INT Description</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents descriptions of entities of any kind as an INT9 Semantic Feature (and INT Pragmatic Feature). (Its occurrences in specific texts or images are INT2 Actualizations of Feature.) The Actualization can be linked to the described entity (an F1 Work, E73 Information Object, INT1 Passage, INT2 Actualization of Feature, INT3 Interrelation, INT4 Feature or INT6 Architext) via CIDOC CRM’s P129 is about; this would additionally render the Actualization of the INT Description an E89 Propositional Object by inference.</rdfs:comment>
 	</owl:Class>
 
 
@@ -1649,6 +1655,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Discipline">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT6_Architext"/>
 		<rdfs:label xml:lang="en">INT Discipline</rdfs:label>
+		<rdfs:comment xml:lang="en">This class comprises INT6 Architexts that group texts and/or images by their belonging to a specific academic, scientific or artistic discipline. The single groupings are its instances.</rdfs:comment>
 	</owl:Class>
 
 
@@ -1658,6 +1665,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Discourse">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT6_Architext"/>
 		<rdfs:label xml:lang="en">INT Discourse</rdfs:label>
+		<rdfs:comment xml:lang="en">This class comprises INT6 Architexts that group texts and/or images in the sense of 'discourse' as described in discourse theory/theories: groupings of several texts and/or images that are related to one another in terms of content, discipline, or otherwise. The single groupings are its instances.</rdfs:comment>
 	</owl:Class>
 
 
@@ -1673,11 +1681,12 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 
 
 
-	<!-- https://w3id.org/lso/intro/INT_Epoch -->
+	<!-- https://w3id.org/lso/intro/INT_Period -->
 
-	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Epoch">
+	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Period">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT6_Architext"/>
-		<rdfs:label xml:lang="en">INT Epoch</rdfs:label>
+		<rdfs:label xml:lang="en">INT Period</rdfs:label>
+		<rdfs:comment xml:lang="en">This class comprises INT6 Architexts that group texts and/or images from a historical period that is characterized by a common feature or by a beginning and an end shaped by specific events. The single groupings are its instances.</rdfs:comment>
 	</owl:Class>
 
 
@@ -1687,6 +1696,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Event">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Event</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents events as an INT9 Semantic Feature: happenings or actions as they are narrated, depicted or referred to in a text or image (e. g., a shipwreck, a wedding). It does not comprise real-world events themselves, which in CIDOC CRM are instances of E5 Event. If a represented event corresponds to a historical one, this can be modeled as an INT18 Reference whose Actualization P67 refers to the E5 Event. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1706,6 +1716,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_FigurativeMeaning">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Figurative Meaning</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents figurative meaning – meaning derived from a figurative reading or interpretation – as an INT9 Semantic Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1715,6 +1726,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Genre">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT6_Architext"/>
 		<rdfs:label xml:lang="en">INT Genre</rdfs:label>
+		<rdfs:comment xml:lang="en">This class comprises INT6 Architexts that group texts and/or images by a shared genre. The single groupings are its instances.</rdfs:comment>
 	</owl:Class>
 
 	<!-- https://w3id.org/lso/intro/INT_GenreSpecifics -->
@@ -1732,6 +1744,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_IndividualCharacter">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Character"/>
 		<rdfs:label xml:lang="en">INT Individual Character</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents individual characters as an INT Character (which is itself an INT9 Semantic Feature): individual fictional or fictionalized persons or other agents, as opposed to INT Type of Character. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment> 
 	</owl:Class>
 
 
@@ -1741,6 +1754,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_IndividualObject">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Object"/>
 		<rdfs:label xml:lang="en">INT Individual Object</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents individual objects as an INT Object (which is itself an INT9 Semantic Feature), as opposed to INT Typical Object. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1750,6 +1764,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_IndividualPlace">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Place"/>
 		<rdfs:label xml:lang="en">INT Individual Place</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents individual places as an INT Place (which is itself an INT9 Semantic Feature), as opposed to INT Type of Place. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.) A reference to a real place can (maybe additionally) be modeled as an INT18 Reference.</rdfs:comment>
 	</owl:Class>
 
 
@@ -1786,6 +1801,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Mood">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Mood</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents mood as an INT9 Semantic Feature in a text or image. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1795,6 +1811,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Motif">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Motif</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents motifs as an INT9 Semantic Feature: recurring, typified elements (e. g., situations, figures, objects, images) that are more concrete than an INT Theme and smaller than an INT Plot (e. g., the leap from a cliff, the unfaithful lover). (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1804,6 +1821,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Movement">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT6_Architext"/>
 		<rdfs:label xml:lang="en">INT Movement</rdfs:label>
+		<rdfs:comment xml:lang="en">This class comprises INT6 Architexts that group texts and/or images by their association with an artistic, literary or similar movement. The single groupings are its instances.</rdfs:comment>
 	</owl:Class>
 
 
@@ -1823,6 +1841,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Object">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Object</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents objects (usually inanimate) as an INT9 Semantic Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1832,6 +1851,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Oeuvre">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT6_Architext"/>
 		<rdfs:label xml:lang="en">INT Oeuvre</rdfs:label>
+		<rdfs:comment xml:lang="en">This class comprises INT6 Architexts that group texts and/or images by having been created by the same person or other agent. The single groupings are its instances.</rdfs:comment>
 	</owl:Class>
 
 
@@ -1841,6 +1861,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Opinion">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Opinion</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents opinions as an INT9 Semantic Feature, usually expressed in language. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.) The Actualization can be linked to the object of the opinion (any entity) via R8 has opinion object.</rdfs:comment>
 	</owl:Class>
 
 
@@ -1850,6 +1871,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Place">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Place</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents places as an INT9 Semantic Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1859,6 +1881,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Plot">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Plot</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents plots as an INT9 Semantic Feature, usually of a narrative text (but not restricted to it). (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 	
 
@@ -1878,6 +1901,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT24_TextualFeature"/>
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Part"/>
 		<rdfs:label xml:lang="en">INT Scene (Drama)</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents scenes as an INT Part of (usually) a drama text. (Its occurrences in specific texts are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1887,15 +1911,17 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_School">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT6_Architext"/>
 		<rdfs:label xml:lang="en">INT School</rdfs:label>
+		<rdfs:comment xml:lang="en">This class comprises INT6 Architexts that group texts and/or images by their association with a certain artistic school or school of thought. The single groupings are its instances.</rdfs:comment>
 	</owl:Class>
 
 
 
-	<!-- https://w3id.org/lso/intro/INT_SpaciallyDefinedArchitext -->
+	<!-- https://w3id.org/lso/intro/INT_SpatiallyDefinedArchitext -->
 
-	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_SpaciallyDefinedArchitext">
+	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_SpatiallyDefinedArchitext">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT6_Architext"/>
 		<rdfs:label xml:lang="en">INT Geographically Defined Architext</rdfs:label>
+		<rdfs:comment xml:lang="en">This class comprises INT6 Architexts that group texts and/or images by their association with a geographical entity (e. g., Spanish literature, North American literature). The single groupings are its instances.</rdfs:comment>
 	</owl:Class>
 
 
@@ -1905,6 +1931,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_State">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT State</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents states (conditions of an entity at a certain time) as an INT9 Semantic Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1914,6 +1941,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Subject">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Subject</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents the subject of a text or image as an INT9 Semantic Feature: the concrete matter it deals with or depicts – specific persons, objects, events or circumstances (e. g., Sappho’s leap from the Leucadian cliff). (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1923,6 +1951,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Subtext">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Subtext</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents the subtext of a text or image as an INT9 Semantic Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1933,6 +1962,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT24_TextualFeature"/>
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Part"/>
 		<rdfs:label xml:lang="en">INT Tableau (Drama)</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents tableaus as an INT Part of (usually) a drama text. (Its occurrences in specific texts are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1942,6 +1972,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_TemporallyDefinedArchitext">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT6_Architext"/>
 		<rdfs:label xml:lang="en">INT Temporally Defined Architext</rdfs:label>
+		<rdfs:comment xml:lang="en">This class comprises INT6 Architexts that group texts and/or images by their association with a certain time span (“the 1920s”). The single groupings are its instances.</rdfs:comment>
 	</owl:Class>
 
 	<!-- https://w3id.org/lso/intro/INT_TextType -->
@@ -1949,6 +1980,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_TextType">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT6_Architext"/>
 		<rdfs:label xml:lang="en">INT Text Type</rdfs:label>
+		<rdfs:comment xml:lang="en">This class comprises INT6 Architexts that group texts and/or images by their association with a certain text type. The single groupings are its instances.</rdfs:comment>
 	</owl:Class>
 
 	<!-- https://w3id.org/lso/intro/INT_Theme -->
@@ -1956,6 +1988,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Theme">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Theme</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents themes as an INT9 Semantic Feature: the general subject area, idea or problem or statement that a text or image develops or explores through its contents, usually identified by interpretation and named by a general term or statement (e. g., love, death, beauty, the conflict between good and evil, the incompatibility of poetic genius and erotic fulfilment, etc.). (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1965,6 +1998,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Theory">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Theory</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents theories as an INT9 Semantic Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1974,6 +2008,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_TimeSpan">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Timespan</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents timespans as an INT9 Semantic Feature: periods or points in time as they are narrated, depicted or referred to in a text or image (e. g., a summer night, antiquity as the setting of a novel). It does not comprise real-world time-spans or periods, which in CIDOC CRM are instances of E52 Time-Span or E4 Period; a reference to such can be modeled as an INT18 Reference. It also does not comprise the temporal structure of narration (e. g., narrating time), which is covered by INT8 Rhetorical Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1983,6 +2018,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Topic">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Topic</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents topics as an INT9 Semantic Feature: the general subject area, an idea or problem a text or image addresses, usually identifiable without interpretational effort. The term complements INT Theme and INT Subject; it is also used to describe non-fictional or non-narrative subject areas. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -1992,6 +2028,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Topos">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Topos</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents topoi – established or traditional themes or motifs – as an INT9 Semantic Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -2001,6 +2038,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_TypeOfCharacter">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Character"/>
 		<rdfs:label xml:lang="en">INT Type of Character</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents types of character as an INT Character (which is itself an INT9 Semantic Feature): characters defined by their typical features (e. g., detective as a type of character), as opposed to INT Individual Character. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -2010,6 +2048,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_TypeOfPlace">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Place"/>
 		<rdfs:label xml:lang="en">INT Type of Place</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents types of place as an INT Place (which is itself an INT9 Semantic Feature): places defined by their typical features, as opposed to INT Individual Place. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 	<!-- https://w3id.org/lso/intro/INT_TypicalObject -->
@@ -2017,6 +2056,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_TypicalObject">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Object"/>
 		<rdfs:label xml:lang="en">INT Typical Object</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents types of object as an INT Object (which is itself an INT9 Semantic Feature): objects defined by their typical features, as opposed to INT Individual Object. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -2026,6 +2066,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_VarietyOfText">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT6_Architext"/>
 		<rdfs:label xml:lang="en">INT Variety of Text</rdfs:label>
+		<rdfs:comment xml:lang="en">This class comprises INT6 Architexts that group texts and/or images by their association with a certain variety of text. The single groupings are its instances.</rdfs:comment>
 	</owl:Class>
 
 
@@ -2038,6 +2079,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT24_TextualFeature"/>
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Part"/>
 		<rdfs:label xml:lang="en">INT Chapter (Prose)</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents chapters as an INT Part of a text, typically a prose text. (Its occurrences in specific texts are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -2047,6 +2089,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Composition">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT10_FormalFeature"/>
 		<rdfs:label xml:lang="en">INT Composition</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents the structured arrangement of elements or features of a text or image as an INT10 Formal Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -2055,7 +2098,9 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Identification">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
+		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_PragmaticFeature"/>
 		<rdfs:label xml:lang="en">INT Identification</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents identifications of entities of any kind as an INT9 Semantic Feature (and INT Pragmatic Feature). (Its occurrences in specific texts or images are INT2 Actualizations of Feature.) The Actualization can be linked to the identified entity (an INT3 Interrelation or INT2 Actualization of Feature) via R21 identifies.</rdfs:comment>
 	</owl:Class>
 
 
@@ -2066,6 +2111,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT24_TextualFeature"/>
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Part"/>
 		<rdfs:label xml:lang="en">INT Line (Poetry)</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents lines as an INT Part of (usually) a poetic text. (Its occurrences in specific texts are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -2076,6 +2122,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT24_TextualFeature"/>
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Part"/>
 		<rdfs:label xml:lang="en">INT Paragraph (Prose)</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents paragraphs as an INT Part of (usually) a prose text. (Its occurrences in specific texts are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -2085,6 +2132,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Part">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT10_FormalFeature"/>
 		<rdfs:label xml:lang="en">INT Part</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents parts of texts or images as an INT10 Formal Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.) The extent and location of a concrete part can be modeled on the INT1 Passage that the Actualization is shown on (R18), e. g., via R41 has location.</rdfs:comment>
 	</owl:Class>
 
 
@@ -2094,6 +2142,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Situation">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
 		<rdfs:label xml:lang="en">INT Situation</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents situations as an INT9 Semantic Feature. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -2103,16 +2152,18 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_TextualGenreSpecifics">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_GenreSpecifics"/>
 		<rdfs:label xml:lang="en">INT Textual Genre Specifics</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents INT Genre Specifics, specifically features associated with a particular genre of texts. (Its occurrences in specific texts are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
 
-	<!-- https://w3id.org/lso/intro/INT_Verse -->
+	<!-- https://w3id.org/lso/intro/INT_Stanza -->
 
-	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Verse">
+	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_Stanza">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT24_TextualFeature"/>
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_Part"/>
-		<rdfs:label xml:lang="en">INT Verse (Poetry)</rdfs:label>
+		<rdfs:label xml:lang="en">INT Stanza (Poetry)</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents stanzas as an INT Part of (usually) a poetic text. (Its occurrences in specific texts are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -2122,6 +2173,7 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 	<owl:Class rdf:about="https://w3id.org/lso/intro/INT_VisualGenreSpecifics">
 		<rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT_GenreSpecifics"/>
 		<rdfs:label xml:lang="en">INT Visual Genre Specifics</rdfs:label>
+		<rdfs:comment xml:lang="en">This class represents INT Genre Specifics, specifically features associated with a particular genre of visual media. (Its occurrences in specific images are INT2 Actualizations of Feature.)</rdfs:comment>
 	</owl:Class>
 
 
@@ -2162,6 +2214,12 @@ Please note: R4 is a sub-property of CIDOC CRM's P67 refers to, whose domain is 
 
 			INT3 Interrelation – changed superclass from E28 Conceptual Object to E89 Propositional Object; adapted dc:description. Rationale: since R24 is a sub-property of P129, every INT3 Interrelation was inferred to be an E89 anyway; this makes it explicit.
 			INT1 Passage – declared owl:disjointWith INT16 Segment. Rationale: they belong to different levels (text/image vs. manifestation); this prevents an individual from being both a passage and a segment.
+			INT Verse (Poetry) – renamed to INT Stanza (IRI INT_Stanza, label INT Stanza (Poetry)). Rationale: the class stands for stanzas; poetic lines are covered by INT Line.
+			INT Epoch – renamed to INT Period (IRI INT_Period, label INT Period).
+			INT Geographically Defined Architext – corrected a typo in the IRI (INT_SpaciallyDefinedArchitext → INT_SpatiallyDefinedArchitext); the label is unchanged.
+			INT Identification – added rdfs:subClassOf INT Pragmatic Feature (analogous to INT Definition and INT Description).
+			INT24 Textual Feature – adapted the examples in rdfs:comment (poetic verse → poetic line (verse)).
+			Added rdfs:comment with basic definitions to the following classes: INT Part, INT Composition, INT Act, INT Scene, INT Tableau, INT Chapter, INT Paragraph, INT Line, INT Stanza, INT Discipline, INT Discourse, INT Period, INT Genre, INT Movement, INT Oeuvre, INT School, INT Geographically Defined Architext, INT Temporally Defined Architext, INT Text Type, INT Variety of Text, INT Character, INT Individual Character, INT Type of Character, INT Object, INT Individual Object, INT Typical Object, INT Place, INT Individual Place, INT Type of Place, INT Subject, INT Subtext, INT Topic, INT Theme, INT Motif, INT Topos, INT Plot, INT Event, INT State, INT Situation, INT Mood, INT Atmosphere, INT Timespan, INT Theory, INT Figurative Meaning, INT Opinion, INT Constellation, INT Definition, INT Description, INT Identification, INT Textual Genre Specifics, INT Visual Genre Specifics.
 		</rdfs:comment>
 		<rdfs:label xml:lang="en">INTRO v1.0</rdfs:label>
 		<owl:priorVersion rdf:resource="https://w3id.org/lso/intro/beta202506"/>
