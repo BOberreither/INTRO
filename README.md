@@ -22,7 +22,10 @@ If your project uses INTRO, write us a line – we're always interested in your
 
 **PUBLICATIONS/TALKS ON INTRO:**
 - Oberreither, B., Untner, L., and Serles, K. (2026), ‚Semantic Modelling of Intermedial and Intertextual References in Comics: A Case Study on Max Baitinger's Sibylla (2021)‘, DHd 2026 – Extended Abstract, [see <a href="https://zenodo.org/records/18696375">here</a> for the full text].
-- When Worlds Collide: A Literary Linked Open Data Model Critiqueathon. Workshop by Ingo Boerner et al., DH2025, 15 July 2025 (9.00-12.30), NOVA FCSH/Universidade NOVA de Lisboa
+- Untner, L. (2025), From Wikidata to CIDOC CRM: A Use Case Scenario for Digital Comparative Literary Studies. In: Journal of Open Humanities Data 11, pp. 1–15, [online](https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.421).
+- Untner, L. (2025), Reading Between the Lines of Data: Critical Data Literacy, Wikidata, and Sappho. In: Articulations, [online](https://articulations.temporal-communities.de/contributions/between-the-lines/).
+- When Worlds Collide: A Literary Linked Open Data Model Critiqueathon. Workshop by Ingo Boerner et al., DH2025, 15 July 2025 (9.00-12.30), NOVA FCSH/Universidade NOVA de Lisboa.
+- Untner, L. (2024), Paradigmen einer digitalen Rezeptionswissenschaft. Produktiv-literarische Rezeptionsphänomene als Linked Data am Beispiel der deutschsprachigen literarischen Sappho-Rezeption. In: Joëlle Weis, Estelle Bunout and Thomas Haider (Eds.): DHd 2024: DH Quo Vadis. 10. Tagung des Verbands »Digital Humanities im deutschsprachigen Raum«. Passau, [online](https://zenodo.org/records/10698386).
 - Oberreither, B. (2024), Text and Image Are the Same, or Close Enough at Least. Reflections on
 Expanding an Ontology for Intertextual Relations Towards Intermediality. Presentation. Linked Open Data and
 Literary Studies, Nov. 19–Nov. 20, 2024, Berlin [see <a href="https://www.temporal-communities.de/research/digital-communities/resources/lod-resources/Bernhard_Oberreither_Text_and_Image.pdf">here</a> for slides].
